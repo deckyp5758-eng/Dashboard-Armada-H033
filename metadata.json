@@ -1,0 +1,7 @@
+{
+  "name": "HUB Kediri – Fleet Command Center",
+  "description": "Dashboard monitoring armada logistik HUB Kediri real-time (Read-Only Command Center).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
